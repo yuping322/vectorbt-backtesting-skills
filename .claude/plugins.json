@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "lastUpdated": 1772698721385,
+  "plugins": [
+    {
+      "filename": "backtest",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills/backtest",
+        "filename": "backtest",
+        "name": "backtest",
+        "description": "Quick backtest a strategy on a symbol. Creates a complete .py script with data fetch, signals, backtest, stats, and plots.",
+        "category": "skills",
+        "type": "skill",
+        "size": 3576,
+        "contentHash": "26d4ba9d38e072a361dd0b5bb3020678d04e803f42ecc0c8daa2696b5e967cb1"
+      }
+    },
+    {
+      "filename": "optimize",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills/optimize",
+        "filename": "optimize",
+        "name": "optimize",
+        "description": "Optimize strategy parameters using VectorBT. Tests parameter combinations and generates heatmaps.",
+        "category": "skills",
+        "type": "skill",
+        "size": 2675,
+        "contentHash": "e6ada7fe7f40d20542d75d1a36d74da560ff03aa5a65e1c66df7eb29d6653445"
+      }
+    },
+    {
+      "filename": "quick-stats",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills/quick-stats",
+        "filename": "quick-stats",
+        "name": "quick-stats",
+        "description": "Quickly fetch data and print key backtest stats for a symbol with a default EMA crossover strategy. No file creation needed - runs inline in a notebook cell or prints to console.",
+        "category": "skills",
+        "type": "skill",
+        "size": 1737,
+        "contentHash": "db2d7fea09b2a25cea42ad7e3ef08f9f9eae07d5fd8e19c3047213e9c65603dc"
+      }
+    },
+    {
+      "filename": "setup",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills/setup",
+        "filename": "setup",
+        "name": "setup",
+        "description": "Set up the Python backtesting environment. Detects OS, creates virtual environment, installs dependencies (openalgo, ta-lib, vectorbt, plotly), and creates the backtesting folder structure.",
+        "category": "skills",
+        "type": "skill",
+        "size": 6042,
+        "contentHash": "7ed5d5d9fd173d74979e8354d3a5a2afd2a3e9e99579704e4aed3fcfa641f02b"
+      }
+    },
+    {
+      "filename": "strategy-compare",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills/strategy-compare",
+        "filename": "strategy-compare",
+        "name": "strategy-compare",
+        "description": "Compare multiple strategies or directions (long vs short vs both) on the same symbol. Generates side-by-side stats table.",
+        "category": "skills",
+        "type": "skill",
+        "size": 2023,
+        "contentHash": "33af6b8e5d22cddf061b50ec10bfb12aef307cef5d38c9cf1c541badcb8c8ebd"
+      }
+    },
+    {
+      "filename": "vectorbt-expert",
+      "type": "skill",
+      "metadata": {
+        "sourcePath": "skills/vectorbt-expert",
+        "filename": "vectorbt-expert",
+        "name": "vectorbt-expert",
+        "description": "VectorBT backtesting expert. Use when user asks to backtest strategies, create entry/exit signals, analyze portfolio performance, optimize parameters, fetch historical data, use VectorBT/vectorbt, compare strategies, position sizing, equity curves, drawdown charts, or trade analysis. Also triggers for openalgo.ta helpers (exrem, crossover, crossunder, flip, donchian, supertrend).",
+        "category": "skills",
+        "type": "skill",
+        "size": 214327,
+        "contentHash": "ed608db75c2473a1dff76eee934d2325d4f7c72d06eeeaaf70c5cc08bc3981e1"
+      }
+    }
+  ]
+}

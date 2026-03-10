@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "skills": {
+    "backtest": {
+      "source": "marketcalls/vectorbt-backtesting-skills",
+      "sourceType": "github",
+      "computedHash": "fa4b20404495d466a35633e9c0731ea654b0c414e9c8244e61096386c4f22b60"
+    },
+    "optimize": {
+      "source": "marketcalls/vectorbt-backtesting-skills",
+      "sourceType": "github",
+      "computedHash": "872599f8fa3265cf80f1128a322d1e7a8a37735953a128e3530110fce1794d97"
+    },
+    "quick-stats": {
+      "source": "marketcalls/vectorbt-backtesting-skills",
+      "sourceType": "github",
+      "computedHash": "4967c1fd7bd5b622b08e38ec88afef6bec577f607a89e3ef0dfc3a1fd603c79c"
+    },
+    "setup": {
+      "source": "marketcalls/vectorbt-backtesting-skills",
+      "sourceType": "github",
+      "computedHash": "c9249233efa35fcf822710cf0a0d4f982efedcc2b6cabcfd49e3f18966ed77dc"
+    },
+    "strategy-compare": {
+      "source": "marketcalls/vectorbt-backtesting-skills",
+      "sourceType": "github",
+      "computedHash": "85ae26984ff25e432d08fdbfc9b948baf30efbfcf7eaa9b6e78a5610c8b626b5"
+    },
+    "vectorbt-expert": {
+      "source": "marketcalls/vectorbt-backtesting-skills",
+      "sourceType": "github",
+      "computedHash": "24bc943d5d8e24c080ee44e09b7b791aa320ece016bef98754960c09c02b5c6c"
+    }
+  }
+}
